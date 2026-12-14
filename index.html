@@ -1,0 +1,570 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Environmental Analytics | Dr. Rohan Shetti | R and data science courses for ecology</title>
+<meta name="description" content="Environmental analytics, pioneered in India by Dr. Rohan Shetti since 2019. Hands-on R and data science courses popular with ecologists and carbon experts, with a valued certificate and high employability for participants.">
+<meta name="keywords" content="environmental analytics, Dr Rohan Shetti, Rohan Shetti, environmental analytics India, R programming for ecology, ecological data analysis course, statistics for ecologists, carbon assessment training, environmental data science workshop, certificate course ecology, The Green Concept, Pune">
+<meta name="author" content="Dr. Rohan Shetti">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.theenvironmentalanalytics.com/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#12332a">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Environmental Analytics">
+<meta property="og:url" content="https://www.theenvironmentalanalytics.com/">
+<meta property="og:title" content="The Environmental Analytics | Data science for the natural world">
+<meta property="og:description" content="Environmental analytics, pioneered in India by Dr. Rohan Shetti. Courses that turn field observations into data and analyses, popular with ecologists and carbon experts.">
+<meta property="og:image" content="https://www.theenvironmentalanalytics.com/assets/img/hero-sahyadri.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://www.theenvironmentalanalytics.com/#org",
+      "name": "The Environmental Analytics",
+      "alternateName": "Environmental Analytics Program",
+      "url": "https://www.theenvironmentalanalytics.com/",
+      "image": "https://www.theenvironmentalanalytics.com/assets/img/hero-sahyadri.jpg",
+      "description": "Environmental analytics training pioneered in India since 2019: hands-on courses in R, statistics and data science, popular with ecologists and carbon experts. Participants earn a valued certificate and skills with high employability.",
+      "foundingDate": "2019",
+      "founder": { "@id": "https://www.theenvironmentalanalytics.com/#rohan-shetti" },
+      "parentOrganization": { "@type": "Organization", "name": "The Green Concept", "url": "https://www.thegreenconcept.co.in" },
+      "areaServed": ["India", "Germany", "Czech Republic", "Europe"],
+      "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressRegion": "Maharashtra", "addressCountry": "IN" },
+      "knowsAbout": ["Environmental analytics", "Ecological data analysis", "R programming", "Statistics for ecology", "Machine learning in ecology", "Carbon assessment"],
+      "sameAs": ["https://www.thegreenconcept.co.in", "https://www.facebook.com/groups/618600838868088/"]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.theenvironmentalanalytics.com/#rohan-shetti",
+      "name": "Dr. Rohan Shetti",
+      "alternateName": ["Rohan Shetti", "Rohan H. Shetti", "R. Shetti"],
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Founder, The Environmental Analytics",
+      "image": "https://www.theenvironmentalanalytics.com/assets/img/team-rohan.webp",
+      "url": "https://www.theenvironmentalanalytics.com/#team",
+      "description": "Landscape ecologist and dendro-ecologist who pioneered environmental analytics training in India. Co-author of studies in Nature, Nature Communications, Global Change Biology and Global Ecology and Biogeography.",
+      "worksFor": { "@id": "https://www.theenvironmentalanalytics.com/#org" },
+      "knowsAbout": ["Environmental analytics", "Dendroecology", "Dendroclimatology", "Landscape ecology", "Climate change", "Carbon assessment", "R programming"],
+      "sameAs": ["https://scholar.google.com/citations?user=O6jM-kgAAAAJ", "https://www.thegreenconcept.co.in/about"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.theenvironmentalanalytics.com/#site",
+      "url": "https://www.theenvironmentalanalytics.com/",
+      "name": "The Environmental Analytics",
+      "publisher": { "@id": "https://www.theenvironmentalanalytics.com/#org" },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="The Environmental Analytics, home">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M16 3c7 2 11 7 11 13 0 7-5 12-11 13C10 28 5 23 5 16 5 10 9 5 16 3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 27V11m0 6l-5-4m5 8l5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>The Environmental<br>Analytics</span>
+  </a>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="#about">About</a>
+    <a href="#mission">Mission</a>
+    <a href="#workshops">Workshops</a>
+    <a href="#consultancy">Consultancy</a>
+    <a href="#publications">Publications</a>
+    <a href="#team">Team</a>
+    <a class="btn btn-small" href="#connect">Get in touch</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero" style="--bg:url('../assets/img/hero-sahyadri.jpg')">
+  <div class="hero-inner">
+    <p class="eyebrow">The educational and research wing of The Green Concept</p>
+    <h1>Data science for the natural world</h1>
+    <p class="lede">Our courses help you learn to convert your observations into data and analyses. Workshops, consultancy and open learning resources for students, researchers and professionals in ecology and environmental sciences, across India and Europe.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#workshops">See our workshops</a>
+      <a class="btn btn-ghost" href="#consultancy">Consultancy</a>
+    </div>
+  </div>
+  <ul class="stats">
+    <li><strong>2019</strong><span>Program founded in Pune</span></li>
+    <li><strong>14</strong><span>Workshops and courses run</span></li>
+    <li><strong>India &amp; Europe</strong><span>Students from India, Germany and the Czech Republic</span></li>
+  </ul>
+  <p class="credit">Sahyadri, Western Ghats</p>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">About</p>
+      <h2>Part of The Green Concept</h2>
+      <p>The Environmental Analytics Program is the educational and research wing of The Green Concept group.</p>
+      <p>At TGC, we are a mix of environmental scientists, ecologists, botanists and data scientists working together with a common goal: developing sustainable solutions for industry, private land owners and governmental institutions.</p>
+      <p>The Environmental Analytics Program was started in 2019 for researchers and students from different backgrounds of ecology and environmental sciences to learn, share and collaborate on research using data science. Since then we have run programs with students from India, Germany and the Czech Republic.</p>
+      <a class="link" href="https://www.thegreenconcept.co.in" target="_blank" rel="noopener">Visit The Green Concept &rarr;</a>
+    </div>
+    <div class="collage">
+      <img src="assets/img/activity-1.jpg" alt="Students working together on a group exercise outdoors" loading="lazy">
+      <img src="assets/img/amboli-flower.jpg" alt="White wildflower from Amboli in the Western Ghats" loading="lazy">
+      <img src="assets/img/activity-5.jpg" alt="Participants filling in data sheets during a field activity" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section tint" id="mission">
+  <div class="wrap split reverse">
+    <figure class="photo tall">
+      <img src="assets/img/amboli-plateau.jpg" alt="Mist over a forested plateau edge at Amboli, Western Ghats" loading="lazy">
+      <figcaption>Amboli, Western Ghats</figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow">Platform mission</p>
+      <h2>Bringing analytics into environmental education</h2>
+      <p>Data science is becoming central to nearly all professions, from biostatistics in medicine to self-organising algorithms in engineering, deep machine learning and artificial intelligence. In environmental and earth sciences, however, the use of analytics is still largely limited to research at doctoral and post-doctoral level.</p>
+      <p>Sophisticated instruments that record environmental data at high resolution are becoming an integral part of monitoring. It is therefore necessary that <em>exploratory analytics</em> and <em>data modelling</em> are integrated into undergraduate and post-graduate environmental studies.</p>
+      <p>This platform hosts teaching and practice materials to address that knowledge gap, starting with an introductory module on analytics (statistics using programming) with one of the most widely used analytical tools: R and RStudio.</p>
+      <ul class="ticks">
+        <li>Course materials from our workshop series, including those hosted at Bharati Vidyapeeth and MIT-WPU, Pune</li>
+        <li>Links to online repositories, databases and academic materials</li>
+        <li>Software and electronic tools for students of environmental analytics</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="--bg:url('../assets/img/urals-rocks.jpg')">
+  <div class="wrap">
+    <p class="eyebrow">Data science in natural sciences</p>
+    <h2>Every discipline now runs on data. Natural sciences should too.</h2>
+    <div class="cols">
+      <p>Nearly all academic and professional disciplines today are directly or indirectly entwined with data science, from the outreach websites of NGOs to government databases, corporate businesses and the fine arts. Disciplines with strong economic incentives have adopted it to optimise their work, and their curricula are making it an integral part.</p>
+      <p>This entwining has been slower in applied natural sciences and their academic institutions. With this platform and our series of Environmental Analytics workshops, we integrate academic materials, online tools and block seminars in basic analytics using R programming for students, researchers and professionals from natural and environmental sciences.</p>
+    </div>
+  </div>
+  <p class="credit">Polar Urals</p>
+</section>
+
+<section class="section" id="approach">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">What you learn</p>
+      <h2>From field observation to data to results</h2>
+      <p>Our courses help you learn to convert your observations into data and analyses: how to record what you see in the field as clean, structured data, analyse it with code, and read the result with confidence.</p>
+    </div>
+    <div class="flow">
+      <article class="step">
+        <span class="num">1</span>
+        <h3>Observe</h3>
+        <figure class="step-fig"><img src="assets/img/activity-6.jpg" alt="Participants recording field observations on paper" loading="lazy"></figure>
+        <p>Start in the field: plots, species, counts and measurements, recorded with a sampling design that answers your research question.</p>
+      </article>
+      <article class="step">
+        <span class="num">2</span>
+        <h3>Structure</h3>
+        <figure class="step-fig sheet" aria-label="Example of a tidy field data table">
+          <table>
+            <thead><tr><th>plot</th><th>species</th><th>elev_m</th><th>cover</th></tr></thead>
+            <tbody>
+              <tr><td>P01</td><td>Eriocaulon sp.</td><td>640</td><td>12</td></tr>
+              <tr><td>P01</td><td>Utricularia sp.</td><td>640</td><td>31</td></tr>
+              <tr><td>P02</td><td>Eriocaulon sp.</td><td>815</td><td>27</td></tr>
+              <tr><td>P03</td><td>Smithia sp.</td><td>990</td><td>44</td></tr>
+              <tr><td>P04</td><td>Utricularia sp.</td><td>1120</td><td>58</td></tr>
+            </tbody>
+          </table>
+        </figure>
+        <p>Turn notebook pages into tidy tables: one row per observation, one column per variable, ready for any analysis.</p>
+      </article>
+      <article class="step">
+        <span class="num">3</span>
+        <h3>Analyse</h3>
+        <figure class="step-fig code" aria-label="Example R code"><pre><code><span class="c"># read, model, plot</span>
+veg &lt;- <span class="f">read.csv</span>(<span class="s">"plots.csv"</span>)
+
+m &lt;- <span class="f">lm</span>(cover ~ elev_m,
+        data = veg)
+<span class="f">summary</span>(m)
+
+<span class="f">ggplot</span>(veg, <span class="f">aes</span>(elev_m, cover)) +
+  <span class="f">geom_point</span>() +
+  <span class="f">geom_smooth</span>(method = <span class="s">"lm"</span>)</code></pre></figure>
+        <p>Write a few lines of R to explore, test and model your data, reproducibly and step by step.</p>
+      </article>
+      <article class="step">
+        <span class="num">4</span>
+        <h3>Interpret</h3>
+        <figure class="step-fig plot">
+          <svg viewBox="0 0 300 200" role="img" aria-label="Illustrative scatter plot of plant cover rising with elevation, with a fitted trend line">
+            <line x1="40" y1="165" x2="285" y2="165" class="ax"/><line x1="40" y1="15" x2="40" y2="165" class="ax"/>
+            <g class="grid"><line x1="40" y1="115" x2="285" y2="115"/><line x1="40" y1="65" x2="285" y2="65"/></g>
+            <polygon points="40,150 285,38 285,74 40,170" class="ci"/>
+            <line x1="40" y1="158" x2="285" y2="54" class="fit"/>
+            <g class="pt"><circle cx="58" cy="152" r="4.5"/><circle cx="74" cy="139" r="4.5"/><circle cx="92" cy="146" r="4.5"/><circle cx="108" cy="124" r="4.5"/><circle cx="126" cy="131" r="4.5"/><circle cx="141" cy="108" r="4.5"/><circle cx="158" cy="116" r="4.5"/><circle cx="172" cy="94" r="4.5"/><circle cx="190" cy="101" r="4.5"/><circle cx="205" cy="78" r="4.5"/><circle cx="223" cy="88" r="4.5"/><circle cx="240" cy="62" r="4.5"/><circle cx="258" cy="71" r="4.5"/><circle cx="272" cy="52" r="4.5"/></g>
+            <text x="162" y="190" text-anchor="middle">Elevation (m)</text>
+            <text x="14" y="90" text-anchor="middle" transform="rotate(-90 14 90)">Cover (%)</text>
+          </svg>
+        </figure>
+        <p>Read the output critically: does the pattern in the numbers match what you saw on site, and what can you conclude from it?</p>
+      </article>
+    </div>
+    <p class="fine">Table, code and plot are illustrative examples.</p>
+  </div>
+</section>
+
+<section class="section tint" id="workshops">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Workshops</p>
+      <h2>Hands-on training since 2019</h2>
+      <p>Three-day, hands-on workshops in statistics, R programming and data processing for ecology, taught by working researchers. Our programs have reached students in India and in Europe, including Germany and the Czech Republic. The next workshop will be announced here.</p>
+    </div>
+
+    <div class="strip">
+      <img src="assets/img/activity-3.jpg" alt="Students discussing data sheets on campus steps" loading="lazy">
+      <img src="assets/img/activity-2.jpg" alt="Group of students gathered around a worksheet" loading="lazy">
+      <img src="assets/img/talk-2024.jpg" alt="Audience at a lecture in Pune, October 2024" loading="lazy">
+      <img src="assets/img/activity-6.jpg" alt="Participants recording observations on paper" loading="lazy">
+    </div>
+
+    <h3 class="sub">Past workshops</h3>
+    <ol class="timeline">
+      <li><span class="yr">2025</span>
+        <article><time>5 – 7 December 2025</time><h4>Data Collection Methods in Plant Science</h4><p>Field, surveys and experiments.</p></article>
+        <article><time>14 – 16 November 2025</time><h4>Flowering Plant Identification</h4><p>Introductory workshop.</p></article>
+        <article><time>27 September 2025</time><h4>Reference Management</h4><p>Hands-on workshop on Mendeley and Zotero.</p></article>
+        <article><time>18 – 20 April 2025</time><h4>Machine Learning in Ecology</h4><p>Certificate program.</p></article>
+      </li>
+      <li><span class="yr">2024</span>
+        <article class="has-poster"><div><time>26 – 28 July 2024</time><h4>Environmental Analytics [EA 2024-7]</h4><p>Basics of R programming and data processing in ecology. Online course.</p></div><a class="poster" href="assets/img/poster-2024-07.jpg"><img src="assets/img/poster-2024-07.jpg" alt="Poster for the July 2024 Environmental Analytics workshop" loading="lazy"></a></article>
+        <article class="has-poster"><div><time>15 – 17 March 2024</time><h4>Environmental Analytics</h4><p>Basics of R programming and data processing in ecology. Online course.</p></div><a class="poster" href="assets/img/poster-2024-03.jpg"><img src="assets/img/poster-2024-03.jpg" alt="Poster for the March 2024 Environmental Analytics workshop" loading="lazy"></a></article>
+      </li>
+      <li><span class="yr">2023</span>
+        <article><time>October 2023</time><h4>Environmental Analytics</h4><p>Basics of R programming and data processing in ecology.</p></article>
+        <article><time>April 2023</time><h4>Advanced Environmental Analytics</h4></article>
+      </li>
+      <li><span class="yr">2022</span>
+        <article><time>June 2022</time><h4>Basic Environmental Analytics</h4></article>
+      </li>
+      <li><span class="yr">2021</span>
+        <article class="has-poster"><div><time>15 – 17 January 2021</time><h4>Basics of Environmental Analytics</h4><p>Workshop 5. Online, hands-on.</p></div><a class="poster" href="assets/img/poster-2021-01.jpg"><img src="assets/img/poster-2021-01.jpg" alt="Poster for the January 2021 Environmental Analytics Basics workshop" loading="lazy"></a></article>
+      </li>
+      <li><span class="yr">2020</span>
+        <article class="has-poster"><div><time>1 – 3 August 2020</time><h4>Environmental Analytics: Basics of R Programming and Statistics</h4><p>Workshop 4.</p></div><a class="poster" href="assets/img/poster-2020-08.jpg"><img src="assets/img/poster-2020-08.jpg" alt="Poster for the August 2020 workshop" loading="lazy"></a></article>
+        <article class="has-poster"><div><time>3 – 5 July 2020</time><h4>Environmental Analytics and Data Modelling Techniques</h4><p>Workshop 3. Regression and correlation, generalised linear modelling, species distribution modelling.</p></div><a class="poster" href="assets/img/poster-2020-07.jpg"><img src="assets/img/poster-2020-07.jpg" alt="Poster for the July 2020 modelling workshop" loading="lazy"></a></article>
+        <article class="has-poster"><div><time>23 – 25 April 2020</time><h4>Statistics &amp; Environmental Analytics</h4><p>Workshop 2.</p></div><a class="poster" href="assets/img/poster-2020-04.jpg"><img src="assets/img/poster-2020-04.jpg" alt="Poster for the April 2020 Statistics and Environmental Analytics workshop" loading="lazy"></a></article>
+      </li>
+      <li><span class="yr">2019</span>
+        <article><time>19 – 21 September 2019</time><h4>Basics of Environmental Analytics</h4><p>Workshop 1. MIT-WPU campus, Pune.</p></article>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="consultancy">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Consultancy</p>
+      <h2>From the research question to the result</h2>
+      <p>We help individuals and institutions plan what data to collect, analyse what they already have, and check that the numbers reflect what was seen in the field.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><img src="assets/img/butterfly-hand.jpg" alt="Butterfly resting on an open hand" loading="lazy">
+        <div><h3>For individuals</h3><p>For students, researchers and professionals working with environmental or ecological data, it is important to understand what kind of data needs to be collected, how it is to be analysed and, most importantly, whether the data realistically reflects on-site observations. We brainstorm and raise contextual questions about the collected data set that lead to meaningful inferences.</p></div></article>
+      <article class="card"><img src="assets/img/trace-planting.jpg" alt="Large group of researchers in a forest after a tree planting activity" loading="lazy">
+        <div><h3>For institutions</h3><p>The scope of analysis differs with each project and its interdependencies with other projects. Every research project needs specific data-collection, maintenance and analytical strategies. We help professionals draw inferences from pre-collected data using explorative analytics, and provide results usable in making policy decisions.</p></div></article>
+      <article class="card"><img src="assets/img/activity-4.jpg" alt="People sketching a plan together on a large sheet of paper" loading="lazy">
+        <div><h3>Pre-project data design</h3><p>The most crucial phase in any project is planning the sampling and data collection: deciding which environmental data is essential to answer the research question. A well brainstormed outline and a structured, consistent data-collection schematic can speed up analysis manifold, save considerable post-sampling processing, and be shared with other researchers as a protocol.</p></div></article>
+      <article class="card"><img src="assets/img/urals-tundra.jpg" alt="Open tundra landscape with distant snow-patched mountains" loading="lazy">
+        <div><h3>Analytics with existing data</h3><p>For parties already collecting data, or holding a pre-collected data set and wanting to explore what information can be extracted from it, we run explorative statistics and advise on how unexplored angles can add value to the results.</p></div></article>
+    </div>
+    <p class="note"><strong>Charges.</strong> Consultation charges differ for every project, depending on the time invested in analysis and planning, and are decided case by case. Please feel free to <a href="#connect">get in touch</a> with any questions; we shall be very glad to answer.</p>
+  </div>
+</section>
+
+<section class="section tint" id="resources">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Resources</p>
+      <h2>Tools we teach and use</h2>
+      <p>Free and widely used software and data sources for students of environmental analytics. Course materials from our workshops will be added here.</p>
+    </div>
+    <div class="tools">
+      <a href="https://www.r-project.org/" target="_blank" rel="noopener"><h3>R</h3><p>The statistical programming language at the heart of our courses.</p></a>
+      <a href="https://posit.co/download/rstudio-desktop/" target="_blank" rel="noopener"><h3>RStudio</h3><p>The desktop environment for writing and running R code.</p></a>
+      <a href="https://www.python.org/" target="_blank" rel="noopener"><h3>Python</h3><p>General-purpose language for data processing and machine learning.</p></a>
+      <a href="https://qgis.org/" target="_blank" rel="noopener"><h3>QGIS</h3><p>Free, open-source GIS for mapping and spatial analysis.</p></a>
+      <a href="https://www.arcgis.com/" target="_blank" rel="noopener"><h3>ArcGIS</h3><p>Maps and shape files for spatial work.</p></a>
+      <a href="https://climexp.knmi.nl/" target="_blank" rel="noopener"><h3>Climate Explorer</h3><p>Climate data and analysis tools from KNMI.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="publications">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Research publications</p>
+      <h2>Teaching grounded in published research</h2>
+      <p>What we teach is what we use in our own peer-reviewed work, including studies published in <em>Nature</em>, <em>Nature Communications</em>, <em>Global Change Biology</em> and <em>Global Ecology and Biogeography</em>, and research across India, Europe and the Arctic.</p>
+    </div>
+    <ul class="journals" aria-label="Selected journals">
+      <li>Nature</li><li>Nature Communications</li><li>Global Change Biology</li><li>Global Ecology and Biogeography</li><li>Science of the Total Environment</li><li>Environmental Pollution</li><li>Dendrochronologia</li><li>Basic and Applied Ecology</li>
+    </ul>
+
+    <div class="tabs" role="tablist" aria-label="Publications by author">
+      <button role="tab" aria-selected="true" aria-controls="pub-rohan" id="tab-rohan">Dr. Rohan Shetti</button>
+      <button role="tab" aria-selected="false" aria-controls="pub-aboli" id="tab-aboli">Dr. Aboli Kulkarni</button>
+      <button role="tab" aria-selected="false" aria-controls="pub-girish" id="tab-girish">Dr. Girish Kulkarni</button>
+    </div>
+
+    <div class="pubs" id="pub-rohan" role="tabpanel" aria-labelledby="tab-rohan">
+      <p class="pub-src">Source: <a href="https://scholar.google.com/citations?user=O6jM-kgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile</a>. <span class="hi">High-impact</span> marks papers in Nature, Nature Communications, GCB and GEB.</p>
+      <h3>2026</h3>
+      <ol>
+        <li>Kolte RR, Kulkarni GM, <b>Shetti RH</b>, Prabhukhanolkar RD, Janarthanam MK, Kulkarni AG. Environmental predictors of distribution of herbaceous endemic species from lateritic rock outcrops of the Western Ghats and Konkan region, India. <i>Discover Plants</i> 3(1), 155.</li>
+        <li>Everest JJ, Myers-Smith IH, Criado MG, Bjorkman AD, Wauchope HS, et al. Functional diversity of tundra vascular plants over space and time. <i>EcoEvoRxiv</i> (preprint).</li>
+        <li>Hegde B, Hegde N, Raghavendra HV, <b>Shetti R</b>, Kambalagere Y. Microclimatic niche separation among swamp, forest, and edge species in Myristica swamps of the Western Ghats, India. <i>Wetlands Ecology and Management</i> 34(2), 30.</li>
+        <li>Boonen K, <b>Shetti R</b>, Navrátil T, Nováková T, Rohovec J, Zeibertová A, et al. Urban trees for reconstructing historical trends in atmospheric mercury pollution. <i>Applied Geochemistry</i>, 106805.</li>
+        <li>Shigwan BK, Kulkarni A, Smrithy V, Page NV, <b>Shetti R</b>, Datar MN. Assessing the impact of differential protection regimes on tree diversity and composition in the Western Ghats: insights for conservation strategies. <i>Discover Ecology</i> 2(1), 2.</li>
+      </ol>
+      <h3>2025</h3>
+      <ol>
+        <li><span class="hi">High-impact</span> Tumajer J, Kašpar J, Altman J, Altmanová N, Camarero JJ, Cienciala E, et al. Longer growing seasons will not offset growth loss in drought-prone temperate forests of Central-Southeast Europe. <i>Nature Communications</i> 16(1), 9535.</li>
+        <li>Boonen K, <b>Shetti R</b>, Navrátil T, Nováková T, Rohovec J, Lehejček J. Atmospheric mercury pollution recorded in conifer tree rings: disentangling the effects of tree-ring width, water content, and climate on mercury concentrations. <i>Dendrochronologia</i> 92, 126370.</li>
+        <li>Smrithy V, Kulkarni A, Shigwan BK, <b>Shetti R</b>, Datar MN. Floristic composition and plant functional type diversity of the basalt cliffs of Western Ghats, India. <i>Basic and Applied Ecology</i> 83, 1–11.</li>
+      </ol>
+      <h3>2024</h3>
+      <ol>
+        <li><span class="hi">High-impact</span> Kašpar J, Tumajer J, Altman J, Altmanová N, Čada V, Čihák T, Doležal J, et al. Major tree species of Central European forests differ in their proportion of positive, negative, and nonstationary growth trends. <i>Global Change Biology</i> 30(1), e17146.</li>
+        <li>Jevšenak J, Klisz M, Mašek J, Čada V, Janda P, Svoboda M, Vostarek O, et al. Incorporating high-resolution climate, remote sensing and topographic data to map annual forest growth in central and eastern Europe. <i>Science of the Total Environment</i> 913, 169692.</li>
+        <li><b>Shetti R</b>, Boonen K, Smiljanić M, Tejnecký V, Drábek O, Lehejček J. Do trees respond to pollution? A network study of the impact of pollution on spruce growth from Europe. <i>Environmental Pollution</i> 350, 124012.</li>
+        <li>Datye S, Smiljanic M, <b>Shetti R</b>, MacRae-Miller A, van Teijlingen E, et al. Prenatal maternal mental health and resilience in the United Kingdom during the SARS-CoV-2 pandemic: a cross-national comparison. <i>Frontiers in Psychiatry</i> 15, 1411761.</li>
+      </ol>
+      <h3>2023</h3>
+      <ol>
+        <li>Kulkarni A, <b>Shetti R</b>, Shigwan BK, Smrithy V, Datar MN. The relationship between vegetation, plant functional diversity and environment on rock outcrops in the Western Ghats, India. <i>Plant Ecology &amp; Diversity</i> 16(1–2), 87–98.</li>
+        <li>Kulkarni A, Shigwan BK, Vijayan S, Watve A, <b>Shetti R</b>, Datar MN. First record and floristic inventory of a rare low-level basalt mesa in the Western Ghats of India. <i>National Academy Science Letters</i> 46(2), 99–102.</li>
+      </ol>
+      <h3>2022</h3>
+      <ol>
+        <li><b>Shetti R</b>, Lehejček J, Zacharová J. Do trees on agrarian stone walls respond to contemporary climate warming?</li>
+      </ol>
+      <h3>2021</h3>
+      <ol>
+        <li><span class="hi">High-impact</span> Tumajer J, Buras A, Camarero JJ, Carrer M, <b>Shetti R</b>, Wilmking M, et al. Growing faster, longer or both? Modelling plastic response of <i>Juniperus communis</i> growth phenology to climate change. <i>Global Ecology and Biogeography</i> 30(11), 2229–2244.</li>
+        <li>Kulkarni A, <b>Shetti R</b>, Shigwan BK, Vijayan S, Datar MN. What determines vegetation on rock outcrops of the Western Ghats: the macro-environment or lithotype? <i>Folia Geobotanica</i> 56(2), 149–165.</li>
+      </ol>
+      <h3>2020</h3>
+      <ol>
+        <li><span class="hi">High-impact</span> Wilmking M, van der Maaten-Theunissen M, van der Maaten E, et al. Global assessment of relationships between climate and tree growth. <i>Global Change Biology</i> 26(6), 3212–3220.</li>
+        <li><span class="hi">High-impact</span> Thomas HJD, Bjorkman AD, Myers-Smith IH, Elmendorf SC, Kattge J, et al. Global plant trait relationships extend to the climatic extremes of the tundra biome. <i>Nature Communications</i> 11(1), 1351.</li>
+      </ol>
+      <h3>2018</h3>
+      <ol>
+        <li><span class="hi">High-impact</span> Bjorkman AD, Myers-Smith IH, Elmendorf SC, Normand S, Rüger N, et al. Plant functional trait change across a warming tundra biome. <i>Nature</i> 562(7725), 57–62.</li>
+        <li><span class="hi">High-impact</span> Bjorkman AD, Myers-Smith IH, Elmendorf SC, Normand S, Thomas HJD, et al. Tundra Trait Team: a database of plant traits spanning the tundra biome. <i>Global Ecology and Biogeography</i> 27(12), 1402–1411.</li>
+        <li><b>Shetti R</b>, Buras A, Smiljanic M, Wilmking M. Climate sensitivity is affected by growth differentiation along the length of <i>Juniperus communis</i> L. shrub stems in the Ural Mountains. <i>Dendrochronologia</i> 49, 29–35.</li>
+        <li><b>Shetti R</b>, Buras A, Smiljanic M, Hallinger M, Grigoriev AA, Wilmking M. Does sex matter? Gender-specificity and its influence on site-chronologies in the common dioecious shrub <i>Juniperus communis</i>. <i>Dendrochronologia</i> 49, 118–126.</li>
+        <li>Wilmking M, Buras A, Lehejček J, Lange J, <b>Shetti R</b>, van der Maaten E. Influence of larval outbreaks on the climate reconstruction potential of an Arctic shrub. <i>Dendrochronologia</i> 49, 36–43.</li>
+        <li><b>Shetti R</b>. Potential of shrubs in the evolving field of Arctic and Alpine dendroecology: methods in shrub dendro-ecology. Doctoral thesis.</li>
+      </ol>
+      <h3>2017</h3>
+      <ol>
+        <li><span class="hi">High-impact</span> Pellizzari E, Camarero JJ, Gazol A, Granda E, <b>Shetti R</b>, Wilmking M, et al. Diverging shrub and tree growth from the Polar to the Mediterranean biomes across the European continent. <i>Global Change Biology</i> 23(8), 3169–3180.</li>
+        <li>Lehejček J, Buras A, <b>Shetti R</b>, Pellizzari E, Wilmking M. Call to complete the circumarctic juniper network: an environmental proxy (extended abstract). <i>Czech Polar Reports</i> 7(2), 327–330.</li>
+      </ol>
+    </div>
+    <div class="pubs" id="pub-aboli" role="tabpanel" aria-labelledby="tab-aboli" hidden>
+      <p class="pub-src">Source: <a href="https://orcid.org/0000-0002-4495-977X" target="_blank" rel="noopener">ORCID record</a>.</p>
+      <h3>2026</h3>
+      <ol>
+        <li>De Paula LFA, Perillo LN, Ottaviani G, Carmo FF, Datar MN, Enebeli-Ekwutoziam KC, Fogliani B, Hopper SD, <b>Kulkarni A</b>, Lambers H, et al. Scientists' warning on the global destruction of rock outcrop ecosystems. <i>Conservation Biology</i> 40(5), e70316. <a href="https://doi.org/10.1111/cobi.70316" target="_blank" rel="noopener">doi</a></li>
+        <li>Kolte RR, Kulkarni GM, Shetti RH, Prabhukhanolkar RD, Janarthanam MK, <b>Kulkarni AG</b>. Environmental predictors of distribution of herbaceous endemic species from lateritic rock outcrops of the Western Ghats and Konkan region, India. <i>Discover Plants</i> 3, 155. <a href="https://doi.org/10.1007/s44372-026-00611-2" target="_blank" rel="noopener">doi</a></li>
+        <li>Shigwan BK, <b>Kulkarni A</b>, Smrithy V, Page NV, Shetti R, Datar MN. Assessing the impact of differential protection regimes on tree diversity and composition in the Western Ghats: insights for conservation strategies. <i>Discover Ecology</i> 2, 2. <a href="https://doi.org/10.1007/s44396-025-00016-7" target="_blank" rel="noopener">doi</a></li>
+        <li>Burns R, Glushkevich A, <b>Kulkarni A</b>, Kolesnikova UK, Kolář F, Scott AD, Novikova PYu. Diploid origins and early genome stabilization in the allotetraploid <i>Arabidopsis suecica</i>. <i>New Phytologist</i> 249(1), 524–538. <a href="https://doi.org/10.1111/nph.70689" target="_blank" rel="noopener">doi</a></li>
+      </ol>
+      <h3>2025</h3>
+      <ol>
+        <li>Smrithy V, <b>Kulkarni A</b>, Shigwan BK, Shetti RH, Datar MN. Floristic composition and plant functional type diversity of the basalt cliffs of Western Ghats, India. <i>Basic and Applied Ecology</i> 83, 1–11. <a href="https://doi.org/10.1016/j.baae.2024.12.007" target="_blank" rel="noopener">doi</a></li>
+      </ol>
+      <h3>2023</h3>
+      <ol>
+        <li><b>Kulkarni A</b>, Shetti RH, Shigwan BK, Smrithy V, Datar MN. The relationship between vegetation, plant functional diversity and environment on rock outcrops in the Western Ghats, India. <i>Plant Ecology &amp; Diversity</i> 16(1–2), 87–98. <a href="https://doi.org/10.1080/17550874.2023.2255999" target="_blank" rel="noopener">doi</a></li>
+        <li>Smrithy V, <b>Kulkarni A</b>, Shigwan BK, Porembski S, Datar MN. Desiccation-tolerant vascular plants from Western Ghats, India: review, updated checklist, future prospects and new insights. <i>Nordic Journal of Botany</i> 2023(5), e03939. <a href="https://doi.org/10.1111/njb.03939" target="_blank" rel="noopener">doi</a></li>
+        <li><b>Kulkarni A</b>, Shigwan BK, Smrithy V, Watve AV, Karthick B, Datar MN. Indian rock outcrops: review of flowering plant diversity, adaptations, floristic composition and endemism. <i>Tropical Ecology</i> 64(3), 408–424. <a href="https://doi.org/10.1007/s42965-022-00283-5" target="_blank" rel="noopener">doi</a></li>
+        <li><b>Kulkarni A</b>, Shigwan BK, Smrithy V, Watve A, Shetti R, Datar MN. First record and floristic inventory of a rare low-level basalt mesa in the Western Ghats of India. <i>National Academy Science Letters</i> 46(2), 99–102. <a href="https://doi.org/10.1007/s40009-022-01188-6" target="_blank" rel="noopener">doi</a></li>
+        <li>Rahim SA, <b>Kulkarni A</b>, Kodandaramaiah U. Drivers of phenotypic differentiation across rock outcrop sky islands in <i>Impatiens</i> plants. <i>bioRxiv</i> (preprint). <a href="https://doi.org/10.1101/2023.11.01.565130" target="_blank" rel="noopener">doi</a></li>
+      </ol>
+      <h3>2022</h3>
+      <ol>
+        <li><b>Kulkarni A</b>, Smrithy V, Shigwan BK, Padhye SM, Dahanukar N, Datar MN. Environmental determinants of aquatic vegetation in rock pools of northern Western Ghats, India. <i>Fundamental and Applied Limnology</i> 196(1), 15–26. <a href="https://doi.org/10.1127/fal/2022/1429" target="_blank" rel="noopener">doi</a></li>
+        <li><b>Kulkarni A</b>, Roy S, Yogeshwaran M, Shigwan BK, Vijayan S, et al. Vanishing waters: water chemistry of temporary rock pools of the Western Ghats, India. <i>Water Practice &amp; Technology</i> 17(1), 234–245. <a href="https://doi.org/10.2166/wpt.2021.107" target="_blank" rel="noopener">doi</a></li>
+      </ol>
+      <h3>2021</h3>
+      <ol>
+        <li><b>Kulkarni A</b>, Shetti RH, Shigwan BK, Smrithy V, Datar MN. What determines vegetation on rock outcrops of the Western Ghats: the macro-environment or lithotype? <i>Folia Geobotanica</i> 56(2–3), 149–165. <a href="https://doi.org/10.1007/s12224-021-09399-3" target="_blank" rel="noopener">doi</a></li>
+        <li>Rahim SA, Kodandaramaiah U, <b>Kulkarni A</b>, Barua D. Striking between-population floral divergences in a habitat specialized plant. <i>PLoS ONE</i> 16(6), e0253038. <a href="https://doi.org/10.1371/journal.pone.0253038" target="_blank" rel="noopener">doi</a></li>
+      </ol>
+      <h3>2020</h3>
+      <ol>
+        <li>Shigwan BK, <b>Kulkarni A</b>, Smrithy V, Choudhary RK, Datar MN. An assessment of the local endemism of flowering plants in the northern Western Ghats and Konkan regions of India: checklist, habitat characteristics, distribution, and conservation. <i>Phytotaxa</i> 440(1). <a href="https://doi.org/10.11646/phytotaxa.440.1.2" target="_blank" rel="noopener">doi</a></li>
+      </ol>
+      <h3>2018</h3>
+      <ol>
+        <li><b>Kulkarni A</b>, Upadhye AS, Dahanukar N, Datar MN. Floristic uniqueness and effect of degradation on diversity: a case study of sacred groves from northern Western Ghats. <i>Tropical Ecology</i> 59(1), 119–127.</li>
+      </ol>
+      <h3>2014</h3>
+      <ol>
+        <li>Awasarkar U, <b>Kulkarni A</b>, Datar MN, Upadhye AS. Checklist of angiosperms of Bhor Taluka, Pune District, northern Western Ghats of Maharashtra, India, based on herbarium records. <i>Check List</i> 10(4), 835–849. <a href="https://doi.org/10.15560/10.4.835" target="_blank" rel="noopener">doi</a></li>
+        <li><b>Kulkarni A</b>, Datar MN, Awasarkar U, Upadhye AS. Northernmost distribution of five tree species to the Western Ghats from the sacred groves of Pune District, Maharashtra, India. <i>Journal of Threatened Taxa</i> 6(8), 6093–6100. <a href="https://doi.org/10.11609/jott.o3644.6093-100" target="_blank" rel="noopener">doi</a></li>
+      </ol>
+    </div>
+
+    <div class="pubs" id="pub-girish" role="tabpanel" aria-labelledby="tab-girish" hidden>
+      <p class="pub-src">Sources: <a href="https://sites.google.com/site/girishkulkarniwebpage/publications" target="_blank" rel="noopener">personal publications page</a> and <a href="https://orcid.org/0009-0005-1088-7519" target="_blank" rel="noopener">ORCID record</a>.</p>
+      <h3>2026</h3>
+      <ol>
+        <li>Kolte RR, <b>Kulkarni GM</b>, Shetti RH, Prabhukhanolkar RD, Janarthanam MK, Kulkarni AG. Environmental predictors of distribution of herbaceous endemic species from lateritic rock outcrops of the Western Ghats and Konkan region, India. <i>Discover Plants</i> 3, 155. <a href="https://doi.org/10.1007/s44372-026-00611-2" target="_blank" rel="noopener">doi</a></li>
+      </ol>
+      <h3>2023</h3>
+      <ol>
+        <li>Deshmukh N, Hogadi A, <b>Kulkarni G</b>, Yadav S. Nisnevich local good compactifications. <i>manuscripta mathematica</i> 172(1–2), 127–137. <a href="https://doi.org/10.1007/s00229-022-01402-1" target="_blank" rel="noopener">doi</a></li>
+      </ol>
+      <h3>2022</h3>
+      <ol>
+        <li>Deshmukh N, <b>Kulkarni G</b>, Yadav S. A Nisnevich local Bloch–Ogus theorem over a general base. <i>Journal of Pure and Applied Algebra</i> 226(6), 106978. <a href="https://doi.org/10.1016/j.jpaa.2021.106978" target="_blank" rel="noopener">doi</a></li>
+        <li>Elmanto E, <b>Kulkarni G</b>, Wendt M. A¹-connected components of classifying spaces and purity for torsors. <i>Documenta Mathematica</i> 27, 2657–2689. <a href="https://doi.org/10.4171/dm/x38" target="_blank" rel="noopener">doi</a></li>
+      </ol>
+      <h3>2021</h3>
+      <ol>
+        <li>Deshmukh N, Hogadi A, <b>Kulkarni G</b>, Yadav S. Gabber's presentation lemma over noetherian domains. <i>Journal of Algebra</i> 569, 169–179. <a href="https://doi.org/10.1016/j.jalgebra.2020.10.036" target="_blank" rel="noopener">doi</a></li>
+      </ol>
+      <h3>2020</h3>
+      <ol>
+        <li>Hogadi A, <b>Kulkarni G</b>. Gabber's presentation lemma for finite fields. <i>Journal für die reine und angewandte Mathematik</i> 2020(759), 265–289. <a href="https://doi.org/10.1515/crelle-2017-0049" target="_blank" rel="noopener">doi</a></li>
+        <li><b>Kulkarni G</b>. Gabber's Presentation Lemma. PhD thesis, IISER Pune.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section tint" id="team">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Team</p>
+      <h2>The people behind the program</h2>
+    </div>
+    <div class="team">
+      <article class="person">
+        <img src="assets/img/team-rohan.webp" alt="Dr. Rohan Shetti" loading="lazy">
+        <div><h3>Dr. Rohan Shetti</h3><p class="role">Founder</p>
+        <p>Dr. Rohan Shetti (PhD) is the founder of the Environmental Analytics course and has pioneered it in India since 2019. He was active in dendro-ecological and dendro-climatological research in the sub-arctic regions from 2013 to 2021; his doctoral research examined the response of vegetation to contemporary climate warming in the sub-arctic and alpine regions of Europe and Russia.</p>
+        <p>He brings to the classroom his experience of publishing in high-impact journals, as co-author of studies in <em>Nature</em>, <em>Nature Communications</em>, <em>Global Change Biology</em> and <em>Global Ecology and Biogeography</em>, and has taught students in India, Germany and the Czech Republic. <a href="#publications">See publications</a>.</p>
+        <details><summary>Read more</summary>
+        <p>Dr. Shetti is a post-doctoral scientist at Jan Evangelista Purkyně University in Ústí nad Labem (UJEP), Czech Republic, working on the response of trees to environmental pollution using dendro-ecological and dendro-chemical techniques. He has ongoing collaborative research with Agharkar Research Institute, Pune, on vegetation diversity analyses of rock outcrops in the Western Ghats.</p>
+        <p>He also serves in an honorary capacity as vice-president of the Tribal Mensa Nurturing Program (TMNP), which works on identifying and nurturing gifted students from tribal, remote and underprivileged communities in Maharashtra, India.</p></details></div>
+      </article>
+      <article class="person">
+        <img src="assets/img/team-aboli.jpg" alt="Dr. Aboli Kulkarni" loading="lazy">
+        <div><h3>Dr. Aboli Kulkarni</h3><p class="role">Vegetation ecologist</p>
+        <p>Dr. Aboli Kulkarni is a vegetation ecologist and postdoctoral researcher at the Max Planck Institute for Plant Breeding Research in Germany. Her Ph.D. explored the vegetation–environment relationship and how diversity is shaped on the rock outcrops of the Western Ghats.</p>
+        <details><summary>Read more</summary>
+        <p>Her research investigates vegetation dynamics in the Western Ghats across spatial and temporal scales. She contributes to conservation through IUCN threat assessments and carbon budgeting initiatives, and writes popular science to make ecological concepts accessible to a wider audience. Her current work centres on the ecological and genetic intricacies of polyploidy.</p></details></div>
+      </article>
+      <article class="person">
+        <img src="assets/img/team-aparna.jpg" alt="Dr. Aparna Watve" loading="lazy">
+        <div><h3>Dr. Aparna Watve</h3><p class="role">Conservation ecologist</p>
+        <p>Dr. Aparna Watve is the IUCN SSC Western Ghats Plant Specialist Group Red List Authority Coordinator. She holds a doctorate in vegetation ecology and has 20+ years of experience in conservation action in the Western Ghats hot-spot region.</p>
+        <details><summary>Read more</summary>
+        <p>Her research focuses on special and lesser-known habitats, especially rock outcrops, and on conservation planning linked to livelihoods and community development. She leads the <a href="https://rockoutcropofindia.in/" target="_blank" rel="noopener">Rock Outcrops Network</a>, which has achieved legal protection of biodiversity-rich areas outside the Protected Area Network through community action.</p>
+        <p>She has written 20 papers and co-edited a book on Corporate Biodiversity Management for Sustainable Growth, has been part of threat assessments for the Western Ghats freshwater plants, teaches interdisciplinary subjects on environment and society at various universities, and has served on the plant expert committee of the Maharashtra State Biodiversity Board.</p></details></div>
+      </article>
+      <article class="person">
+        <img src="assets/img/team-girish.jpg" alt="Dr. Girish Kulkarni" loading="lazy">
+        <div><h3>Dr. Girish Kulkarni</h3><p class="role">Mathematics and machine learning</p>
+        <p>Dr. Girish Kulkarni is a researcher with a background in mathematics, machine learning and technologies such as blockchains, and is actively engaged in ecological data analysis, using advanced techniques to reveal ecological patterns.</p>
+        <details><summary>Read more</summary>
+        <p>As a Scientific Assistant at Heinrich-Heine-Universität Düsseldorf and Bergische Universität Wuppertal, he led the development of a reward model for task-oriented dialogue systems using Gaussian processes, and contributed an advanced security feature for banknotes and identity documents.</p>
+        <p>He holds a Ph.D. in Mathematics from the Indian Institute of Science Education and Research, Pune, and Masters degrees from IIT Madras and the University of Western Ontario, Canada.</p></details></div>
+      </article>
+      <article class="person">
+        <img src="assets/img/team-swananda.jpg" alt="Mr. Swananda Khanapurkar" loading="lazy">
+        <div><h3>Mr. Swananda Khanapurkar</h3><p class="role">Complex adaptive systems</p>
+        <p>Researcher, educator and freelancer in the science of Complex Adaptive Systems (CAS), Anthropocene and sustainability studies. He practises CAS to understand, document and model the complex dynamics of coupled social-natural systems.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">From the field</p>
+      <h2>The landscapes we study</h2>
+      <p>Photographs by Dr. Rohan Shetti.</p>
+    </div>
+    <div class="gallery">
+      <a href="assets/img/igatpuri-sahyadri.jpg" class="wide"><img src="assets/img/igatpuri-sahyadri.jpg" alt="Green hills of the Sahyadri near Igatpuri" loading="lazy"><span>Sahyadri, Igatpuri</span></a>
+      <a href="assets/img/jog-falls.jpg"><img src="assets/img/jog-falls.jpg" alt="Jog Falls cascading down a forested cliff" loading="lazy"><span>Jog Falls</span></a>
+      <a href="assets/img/marbled-white.jpg"><img src="assets/img/marbled-white.jpg" alt="Marbled white butterfly on a grass stem" loading="lazy"><span>Marbled white</span></a>
+      <a href="assets/img/nilkund-forest.jpg"><img src="assets/img/nilkund-forest.jpg" alt="Sunlit forest track at Nilkund" loading="lazy"><span>Nilkund forest</span></a>
+      <a href="assets/img/polar-urals.jpg"><img src="assets/img/polar-urals.jpg" alt="Tundra valley in the Polar Urals" loading="lazy"><span>Polar Urals</span></a>
+      <a href="assets/img/bialowieza.jpg" class="wide"><img src="assets/img/bialowieza.jpg" alt="Forest floor carpeted with white wild garlic flowers in Białowieża" loading="lazy"><span>Białowieża</span></a>
+      <a href="assets/img/vetal-tekdi.jpg"><img src="assets/img/vetal-tekdi.jpg" alt="Sunset behind trees at Vetal Tekdi, Pune" loading="lazy"><span>Vetal Tekdi, Pune</span></a>
+      <a href="assets/img/rugen-beech.jpg"><img src="assets/img/rugen-beech.jpg" alt="Beech forest on the island of Rügen" loading="lazy"><span>Rügen</span></a>
+      <a href="assets/img/ankola-field.jpg"><img src="assets/img/ankola-field.jpg" alt="Small house beside a paddy field and coconut palms near Ankola" loading="lazy"><span>Ankola</span></a>
+      <a href="assets/img/kamshet.jpg"><img src="assets/img/kamshet.jpg" alt="Grassland and hills under monsoon clouds at Kamshet" loading="lazy"><span>Kamshet</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band cta" id="connect" style="--bg:url('../assets/img/kamshet.jpg')">
+  <div class="wrap">
+    <p class="eyebrow">Community</p>
+    <h2>Learn with your peers</h2>
+    <p class="lede">An important part of this initiative is helping students, researchers and professionals with their data-processing problems through peer-based learning. Our Facebook group, Bharat Environmental Analytics, is the place to share ideas, materials, data sets and best practices in coding and statistics. Send a request to the group moderator to join.</p>
+    <div class="hero-actions">
+      <a class="btn" href="https://www.facebook.com/groups/618600838868088/" target="_blank" rel="noopener">Join the Facebook group</a>
+      <a class="btn btn-ghost" href="https://www.thegreenconcept.co.in" target="_blank" rel="noopener">Contact The Green Concept</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap foot">
+    <div>
+      <p class="foot-brand">The Environmental Analytics</p>
+      <p>The educational and research wing of The Green Concept. Pune, India.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#about">About</a><a href="#workshops">Workshops</a><a href="#consultancy">Consultancy</a><a href="#resources">Resources</a><a href="#publications">Publications</a><a href="#team">Team</a>
+    </nav>
+    <nav aria-label="Elsewhere">
+      <a href="https://www.thegreenconcept.co.in" target="_blank" rel="noopener">thegreenconcept.co.in</a>
+      <a href="https://www.facebook.com/groups/618600838868088/" target="_blank" rel="noopener">Bharat Environmental Analytics</a>
+    </nav>
+  </div>
+  <p class="copy">&copy; <span id="year">2026</span> The Environmental Analytics. All photographs &copy; Rohan Shetti.</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden><button aria-label="Close">&times;</button><img alt=""><p></p></div>
+<script src="js/main.js"></script>
+</body>
+</html>

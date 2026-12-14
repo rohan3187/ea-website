@@ -1,0 +1,8 @@
+# Source material that should never be published
+*.docx
+/Dr Aboli Kulkarni.jpg
+/Dr Girish Kulkarni.png
+/Swananda Kahanapurkar.jpg
+.claude/
+Thumbs.db
+desktop.ini
