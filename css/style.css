@@ -225,3 +225,9 @@ details[open] summary{margin-bottom:.8em}
   .flow{grid-template-columns:1fr}
   .step::after{display:none!important}
 }
+
+/* logo + contact */
+.logo{width:44px;height:44px;flex:0 0 44px;background:#fff;border-radius:50%;padding:5px;object-fit:contain;box-shadow:0 1px 6px rgba(0,0,0,.25)}
+.foot-brand{display:flex;align-items:center;gap:12px}
+.contact-line{font-size:1.15rem;margin:1.2em 0 0}
+.contact-line a{color:var(--gold);font-weight:600}

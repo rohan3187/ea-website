@@ -12,7 +12,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#12332a">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.png" type="image/png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Environmental Analytics">
 <meta property="og:url" content="https://www.theenvironmentalanalytics.com/">
@@ -32,6 +32,8 @@
       "url": "https://www.theenvironmentalanalytics.com/",
       "image": "https://www.theenvironmentalanalytics.com/assets/img/hero-sahyadri.jpg",
       "description": "Environmental analytics training pioneered in India since 2019: hands-on courses in R, statistics and data science, popular with ecologists and carbon experts. Participants earn a valued certificate and skills with high employability.",
+      "logo": "https://www.theenvironmentalanalytics.com/assets/img/logo.png",
+      "email": "info@thegreenconcept.co.in",
       "foundingDate": "2019",
       "founder": { "@id": "https://www.theenvironmentalanalytics.com/#rohan-shetti" },
       "parentOrganization": { "@type": "Organization", "name": "The Green Concept", "url": "https://www.thegreenconcept.co.in" },
@@ -74,7 +76,7 @@
 
 <header class="nav" id="nav">
   <a class="brand" href="#top" aria-label="The Environmental Analytics, home">
-    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M16 3c7 2 11 7 11 13 0 7-5 12-11 13C10 28 5 23 5 16 5 10 9 5 16 3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 27V11m0 6l-5-4m5 8l5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <img class="logo" src="assets/img/logo.png" alt="The Green Concept logo" width="44" height="44">
     <span>The Environmental<br>Analytics</span>
   </a>
   <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
@@ -293,7 +295,7 @@ m &lt;- <span class="f">lm</span>(cover ~ elev_m,
       <article class="card"><img src="assets/img/urals-tundra.jpg" alt="Open tundra landscape with distant snow-patched mountains" loading="lazy">
         <div><h3>Analytics with existing data</h3><p>For parties already collecting data, or holding a pre-collected data set and wanting to explore what information can be extracted from it, we run explorative statistics and advise on how unexplored angles can add value to the results.</p></div></article>
     </div>
-    <p class="note"><strong>Charges.</strong> Consultation charges differ for every project, depending on the time invested in analysis and planning, and are decided case by case. Please feel free to <a href="#connect">get in touch</a> with any questions; we shall be very glad to answer.</p>
+    <p class="note"><strong>Charges.</strong> Consultation charges differ for every project, depending on the time invested in analysis and planning, and are decided case by case. Please feel free to <a href="#connect">get in touch</a> with any questions, or email <a href="mailto:info@thegreenconcept.co.in">info@thegreenconcept.co.in</a>; we shall be very glad to answer.</p>
   </div>
 </section>
 
@@ -538,9 +540,10 @@ m &lt;- <span class="f">lm</span>(cover ~ elev_m,
     <p class="eyebrow">Community</p>
     <h2>Learn with your peers</h2>
     <p class="lede">An important part of this initiative is helping students, researchers and professionals with their data-processing problems through peer-based learning. Our Facebook group, Bharat Environmental Analytics, is the place to share ideas, materials, data sets and best practices in coding and statistics. Send a request to the group moderator to join.</p>
+    <p class="contact-line">Write to us at <a href="mailto:info@thegreenconcept.co.in">info@thegreenconcept.co.in</a></p>
     <div class="hero-actions">
       <a class="btn" href="https://www.facebook.com/groups/618600838868088/" target="_blank" rel="noopener">Join the Facebook group</a>
-      <a class="btn btn-ghost" href="https://www.thegreenconcept.co.in" target="_blank" rel="noopener">Contact The Green Concept</a>
+      <a class="btn btn-ghost" href="mailto:info@thegreenconcept.co.in">Email us</a>
     </div>
   </div>
 </section>
@@ -550,13 +553,14 @@ m &lt;- <span class="f">lm</span>(cover ~ elev_m,
 <footer class="footer">
   <div class="wrap foot">
     <div>
-      <p class="foot-brand">The Environmental Analytics</p>
+      <p class="foot-brand"><img class="logo" src="assets/img/logo.png" alt="" width="44" height="44" loading="lazy">The Environmental Analytics</p>
       <p>The educational and research wing of The Green Concept. Pune, India.</p>
     </div>
     <nav aria-label="Footer">
       <a href="#about">About</a><a href="#workshops">Workshops</a><a href="#consultancy">Consultancy</a><a href="#resources">Resources</a><a href="#publications">Publications</a><a href="#team">Team</a>
     </nav>
     <nav aria-label="Elsewhere">
+      <a href="mailto:info@thegreenconcept.co.in">info@thegreenconcept.co.in</a>
       <a href="https://www.thegreenconcept.co.in" target="_blank" rel="noopener">thegreenconcept.co.in</a>
       <a href="https://www.facebook.com/groups/618600838868088/" target="_blank" rel="noopener">Bharat Environmental Analytics</a>
     </nav>
